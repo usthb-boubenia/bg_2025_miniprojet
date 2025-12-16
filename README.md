@@ -44,6 +44,7 @@ Ce mini-projet a pour objectif de vous permettre de :
 - **Flask**
 - **AJAX**
 - **Web Services REST**
+- **Bases de données (MySQL)**
 - **Bibliothèque de visualisation (Chart.js ou équivalent)**
 
 ---
@@ -184,3 +185,4 @@ Au-delà du code, ce projet vous permettra de :
 
 💡 *Un bon tableau de bord ne montre pas des chiffres.*  
 💡 *Il raconte une histoire, soutenue par les données.*
+
