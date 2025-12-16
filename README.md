@@ -13,8 +13,10 @@ une **application Web interactive** devient le meilleur support.
 👉 Ce mini-projet vous propose de **jouer le rôle d’analyste et de développeur**,  
 en construisant **votre propre tableau de bord Web**, à partir de **données économiques réelles**, issues de **sources officielles**.
 
----
 
+
+
+---
 ![Tableau de bord](assets/Banière.PNG)
 
 ## 🧠 Intitulé du mini-projet
@@ -112,9 +114,14 @@ Vous pouvez utiliser **une ou plusieurs** des sources suivantes :
 ## 🧑‍🤝‍🧑 Travail en équipe & Git
 
 - Le projet se réalise **en équipe**
-- Chaque équipe doit créer un **compte GitHub** portant le nom :
-pravan_2025_team_X
+Chaque équipe doit travailler sur **un seul dépôt GitHub**, partagé entre les membres de l’équipe  
+(un simple dépôt avec collaborateurs).
 
+Afin de permettre l’identification immédiate de chaque équipe, le **nom du dépôt** doit obligatoirement respecter la convention suivante :
+
+```text
+pravan_2025_team_X
+```
 
 👉 Le numéro `X` de chaque équipe est fourni dans:
 https://docs.google.com/spreadsheets/d/1ejF4l5otVQVVAHf9OOmK6-Q5lFBpJpYRPCngaY_Ls5Y/edit?gid=867714338#gid=867714338
@@ -181,4 +188,3 @@ Au-delà du code, ce projet vous permettra de :
 
 💡 *Un bon tableau de bord ne montre pas des chiffres.*  
 💡 *Il raconte une histoire, soutenue par les données.*
-
