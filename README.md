@@ -15,6 +15,8 @@ en construisant **votre propre tableau de bord Web**, à partir de **données é
 
 ---
 
+![Tableau de bord](assets/Banière.PNG)
+
 ## 🧠 Intitulé du mini-projet
 
 ### **Construire un tableau de bord Web pour l’analyse économique et financière**
@@ -179,3 +181,4 @@ Au-delà du code, ce projet vous permettra de :
 
 💡 *Un bon tableau de bord ne montre pas des chiffres.*  
 💡 *Il raconte une histoire, soutenue par les données.*
+
